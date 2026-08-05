@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Mansoor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:Mohamed.mansoor2004@gmail.com">
+<a href="mailto:mmohamed.mansoor2004@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -99,22 +99,6 @@ Conversational chatbot powered by Groq API with memory and modern UI.
 ☁️ Cloud Projects
 
 Docker, Kubernetes, AWS and Infrastructure projects coming soon.
-
-📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Mansoor4123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mansoor4123&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Mansoor4123&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 📈 Contribution Graph
 
